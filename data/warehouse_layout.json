@@ -1,0 +1,823 @@
+{
+  "warehouse": {
+    "gridWidth": 20,
+    "gridHeight": 15,
+    "cellSize": 1.0,
+    "worldWidth": 20.0,
+    "worldHeight": 15.0
+  },
+  "objects": [
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 0,
+      "worldX": 0.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 1,
+      "gridZ": 0,
+      "worldX": 1.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 2,
+      "gridZ": 0,
+      "worldX": 2.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 3,
+      "gridZ": 0,
+      "worldX": 3.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 4,
+      "gridZ": 0,
+      "worldX": 4.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 5,
+      "gridZ": 0,
+      "worldX": 5.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 6,
+      "gridZ": 0,
+      "worldX": 6.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 7,
+      "gridZ": 0,
+      "worldX": 7.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 8,
+      "gridZ": 0,
+      "worldX": 8.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 9,
+      "gridZ": 0,
+      "worldX": 9.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 10,
+      "gridZ": 0,
+      "worldX": 10.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 11,
+      "gridZ": 0,
+      "worldX": 11.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 12,
+      "gridZ": 0,
+      "worldX": 12.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 13,
+      "gridZ": 0,
+      "worldX": 13.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 14,
+      "gridZ": 0,
+      "worldX": 14.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 15,
+      "gridZ": 0,
+      "worldX": 15.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 16,
+      "gridZ": 0,
+      "worldX": 16.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 17,
+      "gridZ": 0,
+      "worldX": 17.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 18,
+      "gridZ": 0,
+      "worldX": 18.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 0,
+      "worldX": 19.0,
+      "worldZ": 0.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 1,
+      "worldX": 0.0,
+      "worldZ": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 10,
+      "gridZ": 1,
+      "worldX": 10.0,
+      "worldZ": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 11,
+      "gridZ": 1,
+      "worldX": 11.0,
+      "worldZ": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 16,
+      "gridZ": 1,
+      "worldX": 16.0,
+      "worldZ": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 17,
+      "gridZ": 1,
+      "worldX": 17.0,
+      "worldZ": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 1,
+      "worldX": 19.0,
+      "worldZ": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 2,
+      "worldX": 0.0,
+      "worldZ": 2.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 10,
+      "gridZ": 2,
+      "worldX": 10.0,
+      "worldZ": 2.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 11,
+      "gridZ": 2,
+      "worldX": 11.0,
+      "worldZ": 2.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 16,
+      "gridZ": 2,
+      "worldX": 16.0,
+      "worldZ": 2.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 17,
+      "gridZ": 2,
+      "worldX": 17.0,
+      "worldZ": 2.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 2,
+      "worldX": 19.0,
+      "worldZ": 2.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 3,
+      "worldX": 0.0,
+      "worldZ": 3.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 3,
+      "worldX": 19.0,
+      "worldZ": 3.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 4,
+      "worldX": 0.0,
+      "worldZ": 4.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 4,
+      "worldX": 19.0,
+      "worldZ": 4.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 5,
+      "worldX": 0.0,
+      "worldZ": 5.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 5,
+      "worldX": 19.0,
+      "worldZ": 5.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "door",
+      "gridX": 0,
+      "gridZ": 6,
+      "worldX": 0.0,
+      "worldZ": 6.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "shelf",
+      "gridX": 2,
+      "gridZ": 6,
+      "worldX": 2.0,
+      "worldZ": 6.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "shelf",
+      "gridX": 3,
+      "gridZ": 6,
+      "worldX": 3.0,
+      "worldZ": 6.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "shelf",
+      "gridX": 4,
+      "gridZ": 6,
+      "worldX": 4.0,
+      "worldZ": 6.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "shelf",
+      "gridX": 5,
+      "gridZ": 6,
+      "worldX": 5.0,
+      "worldZ": 6.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 6,
+      "worldX": 19.0,
+      "worldZ": 6.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 7,
+      "worldX": 0.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "rack",
+      "gridX": 11,
+      "gridZ": 7,
+      "worldX": 11.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "rack",
+      "gridX": 12,
+      "gridZ": 7,
+      "worldX": 12.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "rack",
+      "gridX": 13,
+      "gridZ": 7,
+      "worldX": 13.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "rack",
+      "gridX": 14,
+      "gridZ": 7,
+      "worldX": 14.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "rack",
+      "gridX": 15,
+      "gridZ": 7,
+      "worldX": 15.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 7,
+      "worldX": 19.0,
+      "worldZ": 7.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 8,
+      "worldX": 0.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 11,
+      "gridZ": 8,
+      "worldX": 11.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 12,
+      "gridZ": 8,
+      "worldX": 12.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 13,
+      "gridZ": 8,
+      "worldX": 13.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 14,
+      "gridZ": 8,
+      "worldX": 14.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 15,
+      "gridZ": 8,
+      "worldX": 15.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 8,
+      "worldX": 19.0,
+      "worldZ": 8.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 9,
+      "worldX": 0.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 11,
+      "gridZ": 9,
+      "worldX": 11.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 12,
+      "gridZ": 9,
+      "worldX": 12.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 13,
+      "gridZ": 9,
+      "worldX": 13.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 14,
+      "gridZ": 9,
+      "worldX": 14.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "office",
+      "gridX": 15,
+      "gridZ": 9,
+      "worldX": 15.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 9,
+      "worldX": 19.0,
+      "worldZ": 9.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 10,
+      "worldX": 0.0,
+      "worldZ": 10.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "pallet",
+      "gridX": 2,
+      "gridZ": 10,
+      "worldX": 2.0,
+      "worldZ": 10.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "pallet",
+      "gridX": 3,
+      "gridZ": 10,
+      "worldX": 3.0,
+      "worldZ": 10.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "pallet",
+      "gridX": 4,
+      "gridZ": 10,
+      "worldX": 4.0,
+      "worldZ": 10.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "pallet",
+      "gridX": 5,
+      "gridZ": 10,
+      "worldX": 5.0,
+      "worldZ": 10.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 10,
+      "worldX": 19.0,
+      "worldZ": 10.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 11,
+      "worldX": 0.0,
+      "worldZ": 11.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 11,
+      "worldX": 19.0,
+      "worldZ": 11.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 12,
+      "worldX": 0.0,
+      "worldZ": 12.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 12,
+      "gridZ": 12,
+      "worldX": 12.0,
+      "worldZ": 12.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 13,
+      "gridZ": 12,
+      "worldX": 13.0,
+      "worldZ": 12.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 12,
+      "worldX": 19.0,
+      "worldZ": 12.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 13,
+      "worldX": 0.0,
+      "worldZ": 13.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 12,
+      "gridZ": 13,
+      "worldX": 12.0,
+      "worldZ": 13.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "forklift_zone",
+      "gridX": 13,
+      "gridZ": 13,
+      "worldX": 13.0,
+      "worldZ": 13.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 13,
+      "worldX": 19.0,
+      "worldZ": 13.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 0,
+      "gridZ": 14,
+      "worldX": 0.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 1,
+      "gridZ": 14,
+      "worldX": 1.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 2,
+      "gridZ": 14,
+      "worldX": 2.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 3,
+      "gridZ": 14,
+      "worldX": 3.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 4,
+      "gridZ": 14,
+      "worldX": 4.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 5,
+      "gridZ": 14,
+      "worldX": 5.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 6,
+      "gridZ": 14,
+      "worldX": 6.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 7,
+      "gridZ": 14,
+      "worldX": 7.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "fire_exit",
+      "gridX": 8,
+      "gridZ": 14,
+      "worldX": 8.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 9,
+      "gridZ": 14,
+      "worldX": 9.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 10,
+      "gridZ": 14,
+      "worldX": 10.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 11,
+      "gridZ": 14,
+      "worldX": 11.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 12,
+      "gridZ": 14,
+      "worldX": 12.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 13,
+      "gridZ": 14,
+      "worldX": 13.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 14,
+      "gridZ": 14,
+      "worldX": 14.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 15,
+      "gridZ": 14,
+      "worldX": 15.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 16,
+      "gridZ": 14,
+      "worldX": 16.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 17,
+      "gridZ": 14,
+      "worldX": 17.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 18,
+      "gridZ": 14,
+      "worldX": 18.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    },
+    {
+      "type": "wall",
+      "gridX": 19,
+      "gridZ": 14,
+      "worldX": 19.0,
+      "worldZ": 14.0,
+      "rotation": 0.0
+    }
+  ],
+  "meta": {
+    "exportedAt": "2026-03-11T19:14:38.372Z",
+    "totalObjects": 101
+  }
+}
